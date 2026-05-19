@@ -1,0 +1,4 @@
+1. creating venv:
+    conda create -p venv python==3.8 -y
+2. activating venv:
+    conda activate /home/michauj/ml_clouds_project/venv    
